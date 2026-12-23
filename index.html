@@ -3,8 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>RIVALON – Free Fire Tournaments</title>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>RIVALON (Ravalon) – Free Fire Tournaments &amp; Free Tournaments App</title>
+<meta name="description" content="Rivalon (Ravalon) app par Free Fire tournaments khelo. Free tournaments join karo, paid entry ₹13 se kam. RIVALON APK download karo (Android).">
+<meta name="robots" content="index,follow">
+<meta name="application-name" content="RIVALON">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RIVALON">
+<meta property="og:title" content="RIVALON (Ravalon) – Free Fire Tournaments &amp; Free Tournaments App">
+<meta property="og:description" content="Rivalon (Ravalon) app par Free Fire tournaments khelo. Free tournaments join karo, paid entry ₹13 se kam. RIVALON APK download karo (Android).">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+<link rel="shortcut icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "RIVALON",
+  "alternateName": ["Ravalon", "Ravilon"],
+  "description": "RIVALON Free Fire tournaments and mobile app."
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light;
@@ -17,7 +36,7 @@
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Sora,'Segoe UI',sans-serif;font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0}
+h1,h2,h3{font-family:'Chakra Petch','Segoe UI',sans-serif;font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 section{padding:52px 0}
 h2{font-size:30px;margin-bottom:24px}
@@ -31,7 +50,7 @@ h2{font-size:30px;margin-bottom:24px}
 
 header{border-bottom:1px solid var(--line)}
 .nav{display:flex;justify-content:space-between;align-items:center;height:60px}
-.brand{font:700 22px Sora,sans-serif;letter-spacing:.06em}
+.brand{font:700 22px 'Chakra Petch',sans-serif;letter-spacing:.06em}
 .nav a.link{color:var(--muted);text-decoration:none}
 
 .hero{padding:56px 0 48px}
@@ -55,7 +74,7 @@ header{border-bottom:1px solid var(--line)}
 
 ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
 ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--panel);padding:16px 18px;border-radius:6px}
-ol.steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 16px/32px Sora,sans-serif;text-align:center}
+ol.steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 16px/32px 'Chakra Petch',sans-serif;text-align:center}
 
 .join{background:var(--panel);border-radius:8px;padding:30px 22px;text-align:center}
 .join p{color:var(--muted);margin:10px 0 22px}.join .download-guide-link{margin:16px 0 0}.download-guide-link .btn{background:transparent;color:var(--accent);}
@@ -144,9 +163,38 @@ ol.steps li:hover{transform:translateY(-3px);border-color:var(--accent)}
   .reveal{opacity:1;transform:none}
 }
 
+/* ===== Gaming skin ===== */
+:root[data-theme="dark"]{--bg:#0a0b14;--panel:#141627;--line:#2c3052;--text:#f2f3ff;--muted:#a3a8c7;--accent:#ff5a1f;--tg:#1687c9}
+h1,h2,h3,.brand,.btn{font-family:'Chakra Petch',sans-serif;text-transform:uppercase}
+.brand{font-style:italic;font-size:24px}
+.btn,.btn.tg{border:0;border-radius:0;padding:16px 28px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.btn:focus-visible{outline-offset:-5px}
+#dl{background:linear-gradient(90deg,#ff3d1f,#ff8a00)}
+.download-guide-link .btn,.hero a[href="#install"]{background:var(--panel);color:var(--text)}
+.hero{padding:72px 0 64px;border-bottom:2px solid var(--accent);background:linear-gradient(115deg,transparent 62%,rgba(255,90,31,.22) 62% 74%,transparent 74% 77%,rgba(255,196,0,.18) 77% 80%,transparent 80%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(127,135,200,.10) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(127,135,200,.10) 39px 40px)}
+.hero h1{font-size:clamp(38px,10vw,72px);font-style:italic;line-height:1.02}
+.trust li{background:var(--panel);border:1px solid var(--line);padding:6px 14px 6px 36px}
+.trust li::before{left:14px;top:.8em}
+h2{border-left:6px solid var(--accent);padding-left:14px}
+.join h2{border:0;padding:0}
+.pic,.install-shot,.join,.shot{border-radius:0}
+.pic:hover,.install-shot:hover{border-color:var(--accent);box-shadow:0 0 24px rgba(255,90,31,.35)}
+details{background:var(--panel);border:1px solid var(--line);padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+:root[data-theme="dark"] .install-warning{background:#261a12;color:#ffd2ae}
+
+#dl{display:inline-flex;align-items:center;gap:10px}
+.droid{width:34px;height:auto;filter:drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000);animation:hop 1.4s ease-in-out infinite;transform-origin:bottom}
+@keyframes hop{0%,60%,100%{transform:none}20%{transform:translateY(-6px) rotate(-10deg)}40%{transform:translateY(-3px) rotate(10deg)}}
+.hero a[href="#install"],.download-guide-link .btn{background:#ffd000;color:#17120a}
+
+:root[data-theme="dark"]{--bg:#000;--panel:#0c0c0c;--line:#242424;--muted:#a6a6a6}
+#dl{background:#06170e;color:#32de84;box-shadow:inset 0 0 0 2px #32de84;background:linear-gradient(135deg,transparent 8px,#32de84 8px 10.5px,transparent 10.5px),linear-gradient(315deg,transparent 8px,#32de84 8px 10.5px,transparent 10.5px),#06170e}
+
 </style>
 <script>
-(function(){try{var t=localStorage.getItem('rivalon-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+(function(){try{var t=localStorage.getItem('rivalon-theme');if(t!=='light'&&t!=='dark'){t='dark'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
 </script>
 </head>
 <body>
@@ -167,14 +215,14 @@ ol.steps li:hover{transform:translateY(-3px);border-color:var(--accent)}
 <main>
 <section class="hero">
   <div class="wrap">
-    <h1>Join Free Fire tournaments on RIVALON</h1>
-    <p>Free tournaments, low entry fees and full-time support, all in one app.</p>
+    <h1>RIVALON Free Fire tournaments</h1>
+    <p>Join free tournaments or low-entry matches on the RIVALON (Ravalon) app, with full-time support.</p>
     <div class="row">
-      <a class="btn" id="dl" href="/Ravilon.apk" download>Download APK</a>
+      <a class="btn" id="dl" href="/Ravilon.apk" download><img class="droid" alt="" src="data:image/png;base64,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">Download APK</a>
       <a class="btn tg" href="https://t.me/ravalon_smash" target="_blank" rel="noopener noreferrer">Join Telegram</a>
       <a class="btn" href="#install">How to download</a>
     </div>
-    <ul class="trust"><li>Free tournaments</li><li>Entry under ₹13</li><li>Full-time support</li></ul>
+    <ul class="trust"><li>Free tournaments</li><li>Sunday free tournaments</li><li>Full-time support</li></ul>
     <p class="note">Install the latest RIVALON app to join tournaments and manage your account. Android only.</p>
   </div>
 </section>
@@ -216,6 +264,8 @@ ol.steps li:hover{transform:translateY(-3px);border-color:var(--accent)}
   </div>
 </section>
 
+<section id="faq"><div class="wrap"><h2>Free Fire tournament FAQs</h2><details><summary>Rivalon kya hai?</summary><p>Rivalon (jise log Ravalon bhi likhte hain) Free Fire tournaments join karne ka Android app hai.</p></details><details><summary>Kya free tournaments milte hain?</summary><p>Haan, bina entry fee wale tournaments hote hain, aur kabhi kabhi free loot tournaments bhi.</p></details><details><summary>Paid tournament ki entry fee kitni hai?</summary><p>Entry fee hamesha ₹13 se kam hoti hai.</p></details><details><summary>Rivalon APK kaise download karein?</summary><p>Is page par Download APK dabayein aur neeche diye install steps follow karein.</p></details></div></section>
+
 <section id="join">
   <div class="wrap">
     <div class="join">
@@ -230,6 +280,8 @@ ol.steps li:hover{transform:translateY(-3px);border-color:var(--accent)}
 
 <footer>
   <div class="wrap">
+    <p>The Android robot is reproduced from work created and shared by Google and used according to terms in the Creative Commons 3.0 Attribution License.</p>
+    <p>RIVALON (Ravalon / Ravilon): Free Fire tournaments app.</p>
     <p>Not affiliated with, endorsed by or sponsored by Garena or Free Fire.</p>
     <p>Contact: rivalon.smash@gmail.com</p>
   </div>
